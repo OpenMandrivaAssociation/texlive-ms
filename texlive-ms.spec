@@ -3,7 +3,7 @@ Version:	57473
 Release:	2
 Summary:	Various LaTeX packages by Martin Schroder
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/ms
+URL:		https://ctan.org/pkg/ms
 License:	LPPL
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/ms.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/ms.doc.r%{version}.tar.xz
